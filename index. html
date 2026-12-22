@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Welcome to My Portfolio</h1>
+        <p>Computer Science Engineering Student</p>
+    </header>
+
+    <section>
+        <h2>About Me</h2>
+        <p>Hello! My name is Eniya.
+        I am a Computer Science Engineering student.
+        I am interested in learning programming
+        and developing new projects.</p>
+    </section>
+
+    <section>
+        <h2>My Skills</h2>
+        <p>Learning C, C++, Java, Python,
+        HTML and CSS.</p>
+    </section>
+
+    <section>
+        <h2>My Projects</h2>
+        <p>Personal Portfolio Website</p>
+    </section>
+
+    <section>
+        <h2>Education</h2>
+        <p>Bachelor of Engineering</p>
+        <p>Computer Science and Engineering</p>
+    </section>
+
+    <footer>
+        <p>Created by Eniya | 2026</p>
+    </footer>
+
+</body>
+</html>
